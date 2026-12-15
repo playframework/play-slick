@@ -3,12 +3,12 @@ resolvers ++= Seq(
 )
 
 addSbtPlugin(
-  "org.playframework" % "sbt-plugin" % sys.props.getOrElse("play.version", "3.1.0-M10-de32fcb4-SNAPSHOT")
+  "org.playframework" % "sbt-plugin" % sys.props.getOrElse("play.version", "3.1.0-M10-8e58e0a9-SNAPSHOT")
 )
 addSbtPlugin(
   "org.playframework" % "play-docs-sbt-plugin" % sys.props.getOrElse(
     "play.version",
-    "3.1.0-M10-de32fcb4-SNAPSHOT"
+    "3.1.0-M10-8e58e0a9-SNAPSHOT"
   )
 )
 
