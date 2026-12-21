@@ -22,7 +22,7 @@ object Version {
   val play = _root_.play.core.PlayVersion.current
 
   val slick = "3.6.1"
-  val h2    = "2.5.252"
+  val h2    = "2.6.260"
 }
 
 object Library {
