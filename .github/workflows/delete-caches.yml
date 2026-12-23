@@ -1,0 +1,23 @@
+name: Delete Caches
+
+on:
+  push:
+    branches: [main, '[0-9]+.x', '[0-9]+.[0-9]+.x']
+  schedule:
+    - cron: "31 * * * *"
+  workflow_dispatch:
+    inputs:
+      dry-run:
+        description: Preview the cleanup without deleting caches
+        type: boolean
+        default: true
+
+permissions:
+  actions: write
+  pull-requests: read
+
+jobs:
+  delete-caches:
+    uses: playframework/.github/.github/workflows/delete-caches.yml@v4
+    with:
+      dry-run: ${{ github.event_name == 'workflow_dispatch' && inputs.dry-run }}
